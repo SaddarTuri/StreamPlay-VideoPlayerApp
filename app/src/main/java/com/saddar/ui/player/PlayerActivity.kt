@@ -63,7 +63,7 @@ class PlayerActivity : AppCompatActivity() {
 
             override fun onIsPlayingChanged(isPlaying: Boolean) {
                 playPauseBtn?.setImageResource(
-                    if (isPlaying) R.drawable.ic_pause else R.drawable.ic_play_arrow
+                    if (isPlaying) R.drawable.ic_exo_icon_pause else R.drawable.ic_play_arrow
                 )
             }
         })
