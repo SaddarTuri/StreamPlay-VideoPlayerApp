@@ -4,15 +4,12 @@ A professional Android video streaming app built with **Media3 ExoPlayer**, **MV
 
 ---
 
-## Screenshots
+## Videos
 
-> *(Add your own screenshots here after running the app)*
 
-| Home | Categories | Favorites | Player |
-|------|------------|-----------|--------|
-| ![Home](docs/home.png) | ![Categories](docs/categories.png) | ![Favorites](docs/favorites.png) | ![Player](docs/player.png) |
+https://github.com/user-attachments/assets/f9b5944f-f8fc-45c1-bf87-cafe0760f6a1
 
----
+
 
 ## Features
 
