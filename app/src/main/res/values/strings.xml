@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">StreamPlay</string>
+    <string name="app_display_name">StreamPlay</string>
+    <string name="featured_video">Featured video</string>
+    <string name="video_thumbnail">Video thumbnail</string>
+    <string name="all_videos">All Videos</string>
+    <string name="up_next">Up Next</string>
+    <string name="play">Play</string>
+    <string name="back">Back</string>
+    <string name="rewind">Rewind 10 seconds</string>
+    <string name="fast_forward">Forward 10 seconds</string>
+    <string name="play_pause">Play / Pause</string>
+    <string name="fullscreen">Toggle fullscreen</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="no_favorites">No favorites yet</string>
+    <string name="no_favorites_hint">Tap the ♥ on any video\nto save it here</string>
+</resources>
